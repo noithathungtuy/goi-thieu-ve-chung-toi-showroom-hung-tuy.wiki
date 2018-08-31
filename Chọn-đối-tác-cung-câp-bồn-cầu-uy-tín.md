@@ -1,0 +1,9 @@
+Tôi là shop chuyên cung cấp bồn cầu tại Hà Nội. Quá trình khởi nghiệp rất vất vả. Vấ vả và khó khăn nhất là việc cọn nhà cung cấp và chính sách làm việc với các nhà phân phối.
+
+Tôi đã làm việc với rất nhiều nhà cung cấp khác nhau cũng như tim hiểu rất nhiều thông tin của các hãng sản xuất khác nhau. Nói chung hãng nào cũng có điểm mạnh điểm yếu của riêng nó. Giá tiền nào cũng có dòng sản phẩm tương ứng. Nếu chỉ để chọn lựa dòng sản phẩm thôi thì tôi rất dễ dàng nhưng chọn đối tác mới là khó. Các chiêu trò kinh doanh luôn luôn tồn tại vì lợi nhuận mà rất nhiều shop đã treo đầu dê bán thịt chó. Khi việc trà trộn sản phẩm kém chất lượng vào để bán cho khách hòng chuộc lợi cao thì tôi không thể chấp nhận được. Tôi luôn tự nhủ là Mình phải làm ăn ngay thẳng không bao giờ làm cái chuyện lừa dối khách hàng kiểm đó.
+
+Để làm được điều ấy thì tôi phải tìm cho ra được nhà cung cấp sản phẩm uy tin cho tôi. Tôi không bị nhà cung cấp lừa thì tôi mới lam được đúng điều toi mong muốn là đem sản phẩm chất lượng tới tay người tiêu dùng. Sau một thời gian đi tìm hiểu và gặp rất nhiều nhà cung cấp. Tôi quyết định lựa chọn Showroom Hùng Túy. Hùng Túy cung cấp cho tôi được tất cả các giấy tờ về thẩm định chất lượng, cam kết trao đổi hàng, chính sách bảo hành, ... Một cách minh bạch. Điều đó làm tôi có niềm tin với Hùng Túy.
+
+Tôi đã phân phối những dòng sản phẩm [bồn cầu nhập khẩu](http://hungtuy.com.vn/bon-cau-pc20412.html) của Hùng Túy được một thời gian cũng tương đối là dài. Tôi thấy khách phản hồi rất tích cực về các dòng sản phẩm [bồn cầu 1 khối](http://hungtuy.com.vn/bon-cau-1-khoi-pc20442.html), [bôn cầu 2 khối](http://hungtuy.com.vn/bon-cau-2-khoi-pc20443.html), bồn cầu điện tử.
+
+Với một người bạn trẻ khởi nghiệp có rất nhiều thứ phải giải quyết nhưng đừng bỏ cuộc bạn nhé. Mọi thứ đều có giải pháp của nó thành quả sẽ tới cùng với sự cố gắng.
